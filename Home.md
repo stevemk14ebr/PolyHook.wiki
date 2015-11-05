@@ -10,9 +10,13 @@ This page contains the How-To portion of the project
 3. Place the entire capstone folder after building into the PolyHook folder, folder structure
    
 --PolyHook
+
    -Capstone
+
    -PolyHook
+
    -PolyHook.sln
+
    -README.md
    
 4. Set your project's library directory to the correct version for capstone, follow step 3 but click library directories instead.
