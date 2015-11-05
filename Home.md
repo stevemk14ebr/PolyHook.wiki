@@ -7,8 +7,14 @@ This page contains the How-To portion of the project
 
 2. Follow the build instruction for capstone to generate the .lib files
 
-3. Set your project's include directory to the include folder for capstone. Navigate to Project->Properties->VC++ Directories->Include Directories->*Click Drop Down- Edit*->New Folder->Select Capstone Include folder
-
+3. Place the entire capstone folder after building into the PolyHook folder, folder structure
+   
+--PolyHook
+   -Capstone
+   -PolyHook
+   -PolyHook.sln
+   -README.md
+   
 4. Set your project's library directory to the correct version for capstone, follow step 3 but click library directories instead.
 
 5. Now that capstone in included into your project simply copy PolyHook.h into your project!
