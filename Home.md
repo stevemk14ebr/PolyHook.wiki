@@ -7,13 +7,13 @@ This page contains the How-To portion of the project
 
 2. Follow the build instruction for capstone to generate the .lib files
 
-3. Place the entire capstone folder after building into the PolyHook folder, folder structure:
+3. Place the entire capstone folder after building into the PolyHook folder, example structure:
    
-> - PolyHook
+> - PolyHook (folder)
 
->   - Capstone
+>   - Capstone (folder)
 
->   - PolyHook
+>   - PolyHook (folder)
 
 >   - PolyHook.sln
 
