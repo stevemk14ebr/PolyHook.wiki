@@ -52,7 +52,7 @@ This page contains the How-To portion of the project
 * _**IAT Hook**_
    * Walks the import address table, finds the source function, swaps the pointer to the source with a pointer to the hook
     
-* _**VEH INT3 Hook**
+* _**VEH INT3 Hook**_
    * Uses an INT3 breakpoint to generate an exception, catches the exception, changes the instruction pointer to the target where the user can do whatever, and restores the protection using a C++ RAII object.
 
 
