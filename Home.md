@@ -3,7 +3,7 @@ This page contains the How-To portion of the project
 
 # Setup - Using PolyHook
 
-0. PolyHook is a header and cpp only library, it does not create a .dll or .lib
+0. PolyHook is a header only library, it does not create a .dll or .lib
 
 1. PolyHook relies on a modified branch of [Capstone](https://github.com/aquynh/capstone). To use PolyHook you must download this modified branch, which can be found [Here](https://github.com/stevemk14ebr/capstone)
 
@@ -21,7 +21,7 @@ This page contains the How-To portion of the project
 
 >   - README.md
    
-5. The example PolyHook project should now compile, if you want to use PolyHook in your own project copy PolyHook.h and PolyHook.cpp into your project and then include Capstone.h and link against capstone.lib
+5. The example PolyHook project should now compile, if you want to use PolyHook in your own project include polyhook.hpp into your project and then include Capstone.h and link against capstone.lib
 
 # Hook Types and Implementation
 * _**x86 Detour**_
